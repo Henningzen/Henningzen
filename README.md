@@ -2,7 +2,7 @@
 
 I am Henning, a software developer and experienced systems architect.
 
-> 🧭 I’m currently preparing to onboard into a new role as Staff Engineer at Zaptec AS, embracing a new domain related to electric vehicle chargers and the infrastructure and public APIs associated with their operations.
+> 🧭 I’m currently preparing to onboard into a new role as Staff Engineer at Zaptec AS, embracing a new domain related to electric vehicle chargers and the infrastructure and public APIs associated with their operations.  
 > 🚢 I have acquired significant experience with **NeTEx** and **SIRI** standards in [Intelligent Transport Systems](https://www.cencenelec.eu/areas-of-work/cen-sectors/transport-and-packaging-cen/intelligent-transport-systems/). I have developed robust solutions that leverage these standards to enhance the core business of my previous employer, Norled AS, for marine public transport.
 
 - 💻 I'm an advocate of Functional Programming as a way to express complex concepts in simple models.
